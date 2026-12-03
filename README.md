@@ -4,8 +4,8 @@ An AI-based application to classify emails.
 
 ## Live Demo
 
-[Click Here to Open AI Email Classifier](YOUR_APP_LINK_HERE)
+[🚀 Open Live App](https://ai-email-classifier.onrender.com)
 
 ## GitHub Repository
 
-[View Source Code](https://github.com/kirtigupta12346-droid/Ai-email-classifier)
+(https://github.com/kirtigupta12346-droid/Ai-email-classifier)
